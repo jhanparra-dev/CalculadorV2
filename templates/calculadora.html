@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculadora</title>
+    </head>
+    <body>
+        <h1 style="text-align: center; color: #007bff;">Calculadora</h1>
+        <h3 style="text-align: center; font-weight: bold;">Hecho por: Jhan Parra</h3>
+        <p style="text-align: center;">Ingresa dos números y selecciona la operación que deseas realizar.</p>
+        <form action="/calcular" method="post" style="text-align: center;">
+            <input type="number" name="num1" placeholder="Número 1" required>
+            <input type="number" name="num2" placeholder="Número 2" required>
+            <select name="operacion" required>
+                <option value="">Selecciona una operación</option>
+                <option value="suma">Suma</option>
+                <option value="resta">Resta</option>
+                <option value="multiplicacion">Multiplicación</option>
+                <option value="division">División</option>
+            </select>
+            <button type="submit" style="padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 5px;">Calcular</button>
+        </form>
+        <p style="text-align: center; margin-top: 1em;"><a href="/calculadora/suma">Ir a la página de suma</a></p>
+        {% if resultado is not none %}
+            <h2 style="text-align: center; color: #28a745;">Resultado: {{ resultado }}</h2>
+        {% endif %}
+    </body>
+
+
+
+
+</html>
