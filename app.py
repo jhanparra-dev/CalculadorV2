@@ -46,59 +46,5 @@ def suma():
         return render_template("suma.html", resultado=resultado)
     return render_template("suma.html")
 
-
-
-
-@app.route("/resta")
-def ruta_resta():
-    a = request.args.get("a", type=float)
-    b = request.args.get("b", type=float)
-    resultado=a-b
-    return f"La resta de los números {a} y {b} es: {resultado}, pulsa para volver <a href='/'>Home</a> "
-
-@app.route("/multiplicacion")
-def ruta_multiplicacion():
-    a = request.args.get("a", type=float)
-    b = request.args.get("b", type=float)
-    resultado=a*b
-    return f"La multiplicación de los números {a} y {b} es: {resultado},pulsa para volver <a href='/'>Home</a> "
-
-@app.route("/division")
-def ruta_division():
-    a = request.args.get("a", type=float)
-    b = request.args.get("b", type=float)
-    resultado=a//b
-    return f"La división de los números {a} y {b} es: {resultado}, pulsa para volver <a href='/'>Home</a>"
-
-@app.route("/random")
-def ruta_random():
-    import random
-    resultado=random.randint(1,100)
-    return f"El número aleatorio generado es: {resultado}, pulsa para volver <a href='/'>Home</a>" 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 if __name__ == "__main__":
     app.run(debug=True)
