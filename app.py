@@ -36,15 +36,5 @@ def calcular():
     return render_template("calculadora.html", resultado=resultado)
 
 
-@app.route("/calculadora/suma", methods=["GET", "POST"])
-def suma():
-    # página dedicada sólo a suma, conserva compatibilidad
-    if request.method == "POST":
-        num1 = request.form.get("num1", type=float)
-        num2 = request.form.get("num2", type=float)
-        resultado = num1 + num2
-        return render_template("suma.html", resultado=resultado)
-    return render_template("suma.html")
-
 if __name__ == "__main__":
     app.run(debug=True)
